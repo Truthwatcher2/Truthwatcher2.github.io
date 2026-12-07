@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Wyldefire Pyrotechnics::Order Form</title>
+    <meta charset="utf-8">
+    <link rel="icon" href="photos/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="wyldefire.css">
+</head>
+<body>
+    <header>
+        <h1>Wyldefire Pyrotechnics</h1>
+    </header>
+    <hr>
+    <nav class="vertical-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="order.html">Order Form</a></li>
+            <li><a href="dropdown.html">Q&A</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2 style="text-align: center;">Order your next great show today!</h2>
+        <p style="text-align: center;">Required fields are marked with an asterisk*.</p>
+        <form name ="contactForm" method="post" action="https://webdevbasics.net/scripts/demo.php" class="vertical-form">
+            <div class="form-group">
+                <label for="firstName">*First Name: </label>
+                <input type="text" name="firstName" id="firstName" required>
+            </div>
+            <div class="form-group">
+                <label for="lastName">*Last Name: </label>
+                <input type="text" name="lastName" id="lastName" required>
+            </div>
+            <div class="form-group">
+                <label for="myEmail">*Email Address: </label>
+                <input type="email" name="myEmail" id="myEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="telephone">Phone Number: </label>
+                <input type="tel" name="telephone" id="telephone" maxlength="12">
+            </div>
+            <div class="form-group">
+                <label for="product">*Desired Product: </label>
+                <input type="text" name="product" id="product" list="products" required>
+                <datalist id="products">
+                    <option>America Forever</option>
+                    <option>Flame of Thrones</option>
+                    <option>Star Voyager</option>
+                    <option>Knights of the Apocalypse</option>
+                    <option>Chameleon X</option>
+                    <option>Golden Peacock</option>
+                    <option>Two if by Sea</option>
+                    <option>Mt Rushmore</option>
+                </datalist>
+            </div>
+            <div class="form-group">
+                <label for="amount">*Amount: (max of 50)</label>
+                <input type="number" name="amount" id="amount" min="0" max="50" required>
+            </div>
+            <div class="form-group">
+                <label for="comments">Comments: </label>
+                <textarea name="comments" id="comments" rows="2" cols="30"></textarea>
+            </div>
+            <input type="submit" value="Submit">
+        </form>
+        <div>
+            <span class="logo"> Wyldefire Pyrotechnics </span><br>
+            3605 Laclede Ave <br>
+            St. Louis, MO 63108<br>
+            <br>
+            557-555-1503<br>
+            <br>
+        </div>
+    </main>
+    <footer>
+        <small><i>
+            Copyright &copy; 2026 Wyldefire Pyrotechnics<br>
+            <a href="support@wyldfire.com">
+                support@wyldfire.com
+            </a>
+        </i></small>
+    </footer>
+</body>
+</html>
